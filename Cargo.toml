@@ -2,7 +2,7 @@
 name = "armature-opentelemetry"
 version = "0.7.0"
 edition = "2024"
-rust-version = "1.94.1"
+rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
 repository = "https://github.com/quinnjr/armature-opentelemetry"
@@ -17,7 +17,6 @@ armature-core = { version = "0.12" }
 # OpenTelemetry core (all versions must match)
 opentelemetry = "0.32"
 opentelemetry_sdk = { version = "0.32", features = ["rt-tokio"] }
-opentelemetry-semantic-conventions = "0.32"
 
 # Tracing - OTLP is the primary and recommended exporter
 opentelemetry-otlp = { version = "0.32", features = ["grpc-tonic", "trace", "metrics"], optional = true }
